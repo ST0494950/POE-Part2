@@ -135,7 +135,7 @@ public class Part2POE {
                         System.out.println("\nOptions:");
                         System.out.println("1 - Send Message");
                         System.out.println("2 - Disregard Message");
-                        System.out.println("3 - Store Mesage to send later");
+                        System.out.println("3 - Store Message to send later");
                         System.out.print("Select an option: ");
                         String actionChoice = scanner.nextLine();
                         
